@@ -1,6 +1,6 @@
 ---
 
-### 2. `Presentation` (`README.md`) — Gorgonian Reef Analysis & Presentation
+### `Presentation` (`README.md`) — Gorgonian Reef Analysis & Presentation
 
 ```markdown
 # Gorgonian Reef Density & Environmental Drivers — Presentation & Analysis
